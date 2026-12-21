@@ -1,0 +1,59 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"**Acceptance criterion:** AC3: report behaviour fighting: toast, admin lists it, level unchanged
+
+**Expected:** Report sent; pending for admin; level stays good
+
+**Actual:** Not run
+
+**Notes:** Not run: no Android device
+
+**Account:** mona.salah
+
+**Student:** s1","0","MA-16-TC03 (Maestro)","","2026-12-21","skipped","2026-12-21","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC2: audit log has a medical view row
+
+**Expected:** One new row for mona.salah and s3
+
+**Actual:** One new row for mona.salah and s3
+
+**Notes:** Admin audit screen is not covered here
+
+**Student:** s3","100","MA-16 student details, medical privacy, behaviour report MA-16-TC02 opening the medical history is logged for the admin","","2026-12-21","passed","2026-12-21","","API","",""
+"**Acceptance criterion:** AC1: open a student with allergy: allergy visible, medical hidden
+
+**Expected:** Allergy 'Peanuts' visible; medical not shown
+
+**Actual:** Not run
+
+**Notes:** Not run: no Android device
+
+**Account:** mona.salah
+
+**Student:** s1","0","MA-16-TC01 (Maestro)","","2026-12-21","skipped","2026-12-21","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC2: tap Show medical history: medical shown, audit log has a medical view row
+
+**Expected:** Medical shown; audit row created
+
+**Actual:** Not run
+
+**Notes:** Not run: no Android device
+
+**Account:** mona.salah
+
+**Student:** s3","0","MA-16-TC02 (Maestro)","","2026-12-21","skipped","2026-12-21","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC3: admin Behaviour reviews lists it; level unchanged until approved
+
+**Expected:** Report pending and listed; level good
+
+**Actual:** Report pending and listed; level good
+
+**Student:** s1","100","MA-16 student details, medical privacy, behaviour report MA-16-TC03 a ""fighting"" report waits for review and leaves the level unchanged","","2026-12-21","passed","2026-12-21","","API","",""
+"**Acceptance criterion:** AC1: allergy visible
+
+**Expected:** 200 with Peanuts, level good
+
+**Actual:** 200 with Peanuts, level good
+
+**Notes:** API check that supports the phone flow
+
+**Student:** s1","100","MA-16 student details, medical privacy, behaviour report MA-16-TC01 student details carry the allergy, contacts and approved adults","","2026-12-21","passed","2026-12-21","","API","",""
