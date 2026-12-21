@@ -1,0 +1,87 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"**Acceptance criterion:** AC3: Report behaviour 'fighting' -> toast; admin Behaviour reviews lists it; level unchanged until approved
+
+**Expected:** Toast shown; pending report listed for admin; level still good
+
+**Actual:** Toast shown, pending report for s1 on the server, level good
+
+**Account:** mona.salah (monitor, BUS-14)
+
+**Student:** Omar Khaled (s1)
+
+**Report:** Fighting or hitting","99000","06-student-behaviour-report","","2026-12-21","passed","2026-12-21","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC3: Report behaviour 'fighting' -> level unchanged until approved
+
+**Expected:** Report pending, level good
+
+**Actual:** Report pending, level good
+
+**Notes:** Supports the UI test
+
+**Account:** mona.salah / school.admin
+
+**Student:** s1/s3","100","MA-16 student details MA-16-TC06 API: fighting report pending, level unchanged","","2026-12-21","passed","2026-12-21","","API","",""
+"**Acceptance criterion:** Risk: medical privacy and report access across buses
+
+**Expected:** 403 each, no audit row
+
+**Actual:** 403 each, no audit row
+
+**Notes:** API test: covers what the screens cannot reach (admin side, other-bus monitor)
+
+**Account:** mona.salah / school.admin
+
+**Student:** s1/s3","100","MA-16 student details MA-16-TC08 API: monitor of another bus is refused","","2026-12-21","passed","2026-12-21","","API","",""
+"**Acceptance criterion:** AC1: Open a student with allergy -> allergy text visible; medical hidden
+
+**Expected:** Allergy visible, medical text hidden
+
+**Actual:** Allergy 'Peanuts' visible, medical hidden, Show medical history button present
+
+**Account:** mona.salah (monitor, BUS-14)
+
+**Student:** Omar Khaled (s1)","97000","04-student-allergy-medical-hidden","","2026-12-21","passed","2026-12-21","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC1: Open a student with allergy -> allergy text visible; medical hidden
+
+**Expected:** Name Omar Khaled, allergies Peanuts, behaviour good
+
+**Actual:** Name Omar Khaled, allergies Peanuts, behaviour good
+
+**Notes:** Supports the UI test
+
+**Account:** mona.salah / school.admin
+
+**Student:** s1/s3","100","MA-16 student details MA-16-TC04 API: student details carry allergy and good level","","2026-12-21","passed","2026-12-21","","API","",""
+"**Acceptance criterion:** AC2: Tap Show medical history -> medical shown; admin Audit log has a medical view row
+
+**Expected:** Medical text shown and audit log has a medical.view row for s3
+
+**Actual:** Medical text shown but the audit log has no medical.view rows (the app never calls POST /v1/students/{id}/medical-views)
+
+**Notes:** Suspected product bug: src/screens/Student.tsx only calls setShowMed(true); no request is sent. API TC05 shows the endpoint itself works.
+
+**Account:** mona.salah (monitor, BUS-14)
+
+**Student:** Youssef Adel (s3)","105000","05-student-medical-view-logged","","2026-12-21","failed","2026-12-21","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC3: level unchanged until approved
+
+**Expected:** Level becomes watch
+
+**Actual:** Level becomes watch
+
+**Notes:** API test: covers what the screens cannot reach (admin side, other-bus monitor)
+
+**Account:** mona.salah / school.admin
+
+**Student:** s1/s3","100","MA-16 student details MA-16-TC07 API: admin approval changes the level only then","","2026-12-21","passed","2026-12-21","","API","",""
+"**Acceptance criterion:** AC2: Tap Show medical history -> admin Audit log has a medical view row
+
+**Expected:** One more medical.view row for s3
+
+**Actual:** One more medical.view row for s3
+
+**Notes:** Supports the UI test
+
+**Account:** mona.salah / school.admin
+
+**Student:** s1/s3","100","MA-16 student details MA-16-TC05 API: medical view is written to the audit log","","2026-12-21","passed","2026-12-21","","API","",""
