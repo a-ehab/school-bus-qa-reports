@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"**Acceptance criterion:** Self-test
+
+**Expected:** Command exits with 0
+
+**Actual:** exit code 1
+
+**Command:** export MAESTRO_CLI_NO_ANALYTICS=1 && ./scripts/start-test-backend.sh && curl -fsS -X POST http://localhost:3100/v1/test/reset > /dev/null && curl -fsS -X PUT -H 'Content-Type: application/json' -d '{""minutes"":450}' http://localhost:3100/v1/test/clock > /dev/null && if [ ""${ANDROID_EMULATOR_ACTIVE:-}"" = 1 ]; then maestro test .maestro/selftest/local-server-login.yaml --format junit --output ""$ALLURE_DIR/maestro-$SELF_TEST_ID.xml"" --test-output-dir ""$OUT_DIR""; else cd backend && npx vitest run test/auth.test.ts; fi","47000","Kit self-test","","2026-12-21","failed","2026-12-21","","Mobile UI (Maestro)","",""
