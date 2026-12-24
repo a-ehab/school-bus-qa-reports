@@ -1,0 +1,16 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"**Expected:** Every check in the flow passes
+
+**Actual:** All checks passed
+
+**Notes:** Passed on the first try","85000","Drop-off: hand-over to an approved adult, and ""nobody home"" keeps the child on the bus.","","2026-12-25","passed","2026-12-25","","Mobile UI (Maestro)","",""
+"**Expected:** Every check in the flow passes
+
+**Actual:** All checks passed
+
+**Notes:** Passed on the first try","58000","Trip time rules: pickup locked before 7:00 AM, drop-off locked until 4:00 PM,","","2026-12-25","passed","2026-12-25","","Mobile UI (Maestro)","",""
+"**Expected:** Every check in the flow passes
+
+**Actual:** All checks passed
+
+**Notes:** Passed on the first try","107000","Maestro smoke test: login, confirm bus, run a morning pickup, end the trip.","","2026-12-25","passed","2026-12-25","","Mobile UI (Maestro)","",""
