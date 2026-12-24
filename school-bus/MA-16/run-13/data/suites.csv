@@ -1,0 +1,75 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"**Acceptance criterion:** Risk: medical privacy and access
+
+**Expected:** All three refused with 403
+
+**Actual:** As expected
+
+**Notes:** Role the app never uses for this student
+
+**Account:** heba.mansour (BUS-09)","100","MA-16 student details MA-16-TC08 API: a monitor of another bus is refused","","2026-12-24","passed","2026-12-24","","API","",""
+"**Acceptance criterion:** AC3: report behaviour 'fighting' -> toast; admin lists it; level unchanged until approved
+
+**Expected:** Toast shown, report pending for admin, level still good
+
+**Actual:** Toast shown, one pending report, level good
+
+**Account:** mona.salah (BUS-14)
+
+**Student:** Omar Khaled (s1)","79000","06-student-behaviour-report-pending","","2026-12-24","passed","2026-12-24","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC1: open a student with allergy -> allergy text visible, medical hidden
+
+**Expected:** Allergy visible, medical history hidden
+
+**Actual:** Allergy visible, medical hidden
+
+**Account:** mona.salah (BUS-14)
+
+**Student:** Omar Khaled (s1)","81000","04-student-allergy-medical-hidden","","2026-12-24","passed","2026-12-24","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC3: admin reviews before score changes
+
+**Expected:** Level becomes watch after approval
+
+**Actual:** As expected
+
+**Notes:** Admin review is not reachable from the phone
+
+**Student:** s1","100","MA-16 student details MA-16-TC07 API: approving changes the level only then","","2026-12-24","passed","2026-12-24","","API","",""
+"**Acceptance criterion:** AC3: level unchanged until approved
+
+**Expected:** Report pending, level good
+
+**Actual:** As expected
+
+**Notes:** Supports TC03
+
+**Student:** s1","100","MA-16 student details MA-16-TC06 API: a fighting report is pending and the level stays unchanged","","2026-12-24","passed","2026-12-24","","API","",""
+"**Acceptance criterion:** AC2: tap Show medical history -> medical shown; admin audit log has a medical view row
+
+**Expected:** Medical text shown and one medical.view audit row for s3
+
+**Actual:** Medical text shown but the audit log has no medical.view row (app never calls the medical-views endpoint)
+
+**Notes:** Suspected product bug: src/screens/Student.tsx only calls setShowMed(true). Endpoint itself works (TC05).
+
+**Account:** mona.salah (BUS-14)
+
+**Student:** Youssef Adel (s3)","80000","05-student-medical-view-logged","","2026-12-24","failed","2026-12-24","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC1: allergy visible
+
+**Expected:** Allergy Peanuts, level good
+
+**Actual:** As expected
+
+**Notes:** Supports TC01
+
+**Account:** mona.salah","100","MA-16 student details MA-16-TC04 API: details carry the allergy and the good level","","2026-12-24","passed","2026-12-24","","API","",""
+"**Acceptance criterion:** AC2: admin audit log has a medical view row
+
+**Expected:** One more medical.view row for s3
+
+**Actual:** As expected
+
+**Notes:** Shows the endpoint works; the app does not call it (TC02)
+
+**Student:** s3","100","MA-16 student details MA-16-TC05 API: a medical view is written to the admin audit log","","2026-12-24","passed","2026-12-24","","API","",""
