@@ -1,0 +1,75 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"**Acceptance criterion:** AC3: Report behaviour 'fighting' -> toast; admin Behaviour reviews lists it; level unchanged until approved
+
+**Expected:** Toast shown, one pending report for the admin, level still good
+
+**Actual:** Toast shown, sheet closed, one pending report, level good
+
+**Account:** mona.salah (BUS-14)
+
+**Student:** Omar Khaled (s1)","81000","06-student-behaviour-report","","2026-12-24","passed","2026-12-24","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC3: report held for review
+
+**Expected:** Report pending, level good
+
+**Actual:** As expected
+
+**Student:** s1","400","MA-16 student details MA-16-TC06 a fighting report is pending and the level is unchanged","","2026-12-24","passed","2026-12-24","","API","",""
+"**Acceptance criterion:** AC3: level unchanged until approved
+
+**Expected:** Level becomes watch after approval
+
+**Actual:** As expected
+
+**Notes:** The app has no approval screen; admin action is API only.
+
+**Student:** s1","400","MA-16 student details MA-16-TC07 admin approval changes the level only then","","2026-12-24","passed","2026-12-24","","API","",""
+"**Acceptance criterion:** AC1: allergy visible
+
+**Expected:** Omar Khaled, Peanuts, good
+
+**Actual:** As expected
+
+**Notes:** Supports TC01 (setup/server-state check).
+
+**Student:** s1","400","MA-16 student details MA-16-TC04 student details carry the allergy and a good level","","2026-12-24","passed","2026-12-24","","API","",""
+"**Acceptance criterion:** Risk: access to other buses' students
+
+**Expected:** All refused
+
+**Actual:** As expected
+
+**Notes:** The app never offers other buses' students.
+
+**Account:** heba.mansour (BUS-09)","400","MA-16 student details MA-16-TC08 a monitor of another bus is refused","","2026-12-24","passed","2026-12-24","","API","",""
+"**Acceptance criterion:** AC2: medical view logged
+
+**Expected:** One more medical.view row
+
+**Actual:** As expected
+
+**Notes:** Shows the endpoint works; the app never calls it (see TC02).
+
+**Student:** s3","400","MA-16 student details MA-16-TC05 a medical view is written to the audit log","","2026-12-24","passed","2026-12-24","","API","",""
+"**Acceptance criterion:** AC2: Tap Show medical history -> medical shown; admin Audit log has a medical view row
+
+**Expected:** Medical text shown and one medical.view audit row for s3
+
+**Actual:** Medical text shown, but the audit log has no medical.view row (0 instead of 1)
+
+**Notes:** Suspected product bug: Student.tsx only calls setShowMed(true); nothing in src/ calls POST /v1/students/{id}/medical-views.
+
+**Account:** mona.salah (BUS-14)
+
+**Student:** Youssef Adel (s3)
+
+**Audit rows:** 0 (expected 1)","82000","05-student-medical-logged","","2026-12-24","failed","2026-12-24","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC1: Open a student with allergy -> allergy text visible; medical hidden
+
+**Expected:** Allergy visible, medical history hidden behind the button
+
+**Actual:** Allergy 'Peanuts' shown; medical hidden; button offered
+
+**Account:** mona.salah (BUS-14)
+
+**Student:** Omar Khaled (s1)","78000","04-student-allergy-medical-hidden","","2026-12-24","passed","2026-12-24","","Mobile UI (Maestro)","",""
