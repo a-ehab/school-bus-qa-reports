@@ -1,0 +1,31 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"**Expected:** Every check in the flow passes
+
+**Actual:** All checks passed
+
+**Notes:** Passed on the first try","100000","Today's plan (skip school) and approved adults.","","2026-12-24","passed","2026-12-24","","Mobile UI (Maestro)","",""
+"**Expected:** Every check in the flow passes
+
+**Actual:** All checks passed
+
+**Notes:** Passed on the first try","72000","Announcements from the school and chat with the bus monitor. Two-children account.","","2026-12-24","passed","2026-12-24","","Mobile UI (Maestro)","",""
+"**Expected:** Every check in the flow passes
+
+**Actual:** All checks passed
+
+**Notes:** Passed on the first try","79000","Drop-off: hand-over to an approved adult, and ""nobody home"" keeps the child on the bus.","","2026-12-24","passed","2026-12-24","","Mobile UI (Maestro)","",""
+"**Expected:** Every check in the flow passes
+
+**Actual:** All checks passed
+
+**Notes:** Passed on the first try","55000","Trip time rules: pickup locked before 7:00 AM, drop-off locked until 4:00 PM,","","2026-12-24","passed","2026-12-24","","Mobile UI (Maestro)","",""
+"**Expected:** Every check in the flow passes
+
+**Actual:** All checks passed
+
+**Notes:** Passed on the first try","93000","Parent smoke test: log in, start the bus from the Demo panel, see it live, picked up alert.","","2026-12-24","passed","2026-12-24","","Mobile UI (Maestro)","",""
+"**Expected:** Every check in the flow passes
+
+**Actual:** All checks passed
+
+**Notes:** Passed on the first try","105000","Maestro smoke test: login, confirm bus, run a morning pickup, end the trip.","","2026-12-24","passed","2026-12-24","","Mobile UI (Maestro)","",""
