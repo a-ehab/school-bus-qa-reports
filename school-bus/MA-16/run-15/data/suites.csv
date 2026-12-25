@@ -1,0 +1,83 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"**Acceptance criterion:** AC2: Tap Show medical history: medical shown, admin Audit log has a medical view row
+
+**Expected:** Medical text appears and the admin audit log has one medical.view row for s3
+
+**Actual:** Medical text appeared, but the audit log had 0 medical.view rows
+
+**Notes:** Suspected product bug: src/screens/Student.tsx only calls setShowMed(true); nothing in src/ calls POST /v1/students/{id}/medical-views (the endpoint works, see TC05).
+
+**Account:** mona.salah (BUS-14)
+
+**Student:** Youssef Adel (s3)","84000","MA-16-TC02 Show medical history is logged for the admin","","2026-12-25","failed","2026-12-25","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC1: Open a student with allergy: allergy text visible, medical hidden
+
+**Expected:** Allergy shown; medical text hidden
+
+**Actual:** Allergy Peanuts shown; medical hidden, Show medical history offered
+
+**Account:** mona.salah (BUS-14)
+
+**Student:** Omar Khaled (s1)","79000","MA-16-TC01 Student with allergy shows it, medical history hidden","","2026-12-25","passed","2026-12-25","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC3: Report behaviour ""fighting"": toast, admin Behaviour reviews lists it, level unchanged until approved
+
+**Expected:** One pending report; level still good
+
+**Actual:** One pending report; level still good
+
+**Account:** mona.salah, school.admin
+
+**Student:** s1","300","MA-16 student details > MA-16-TC06 API: fighting report pending, level unchanged","","2026-12-25","passed","2026-12-25","","API","",""
+"**Acceptance criterion:** AC2: Tap Show medical history: medical shown, admin Audit log has a medical view row
+
+**Expected:** One medical.view row appears
+
+**Actual:** One medical.view row appears
+
+**Notes:** Shows the endpoint works; the app never calls it (TC02).
+
+**Account:** mona.salah, school.admin
+
+**Student:** s3","300","MA-16 student details > MA-16-TC05 API: medical view is written to the audit log","","2026-12-25","passed","2026-12-25","","API","",""
+"**Acceptance criterion:** AC1: Open a student with allergy: allergy text visible, medical hidden
+
+**Expected:** s1 is Omar Khaled, allergy Peanuts, level good
+
+**Actual:** s1 is Omar Khaled, allergy Peanuts, level good
+
+**Notes:** Supports AC1.
+
+**Account:** mona.salah
+
+**Student:** s1","300","MA-16 student details > MA-16-TC04 API: student details carry allergy and good level","","2026-12-25","passed","2026-12-25","","API","",""
+"**Acceptance criterion:** AC3: Report behaviour ""fighting"": toast, admin Behaviour reviews lists it, level unchanged until approved
+
+**Expected:** Level becomes watch after approval
+
+**Actual:** Level becomes watch after approval
+
+**Notes:** Admin review is not reachable from the monitor screens.
+
+**Account:** school.admin
+
+**Student:** s1","300","MA-16 student details > MA-16-TC07 API: admin approval changes the level only then","","2026-12-25","passed","2026-12-25","","API","",""
+"**Acceptance criterion:** AC3: Report behaviour ""fighting"": toast, admin Behaviour reviews lists it, level unchanged until approved
+
+**Expected:** Toast shown, sheet closed, one pending report, level still good
+
+**Actual:** As expected
+
+**Account:** mona.salah (BUS-14)
+
+**Student:** Omar Khaled (s1)","84000","MA-16-TC03 Fighting report is sent, level unchanged until approved","","2026-12-25","passed","2026-12-25","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC1: Open a student with allergy: allergy text visible, medical hidden (risk: privacy across buses)
+
+**Expected:** All three refused with 403, no audit row
+
+**Actual:** All three refused with 403, no audit row
+
+**Notes:** Role the app never uses for this student.
+
+**Account:** heba.mansour (BUS-09)
+
+**Student:** s1 (BUS-14)","300","MA-16 student details > MA-16-TC08 API: monitor of another bus is refused","","2026-12-25","passed","2026-12-25","","API","",""
