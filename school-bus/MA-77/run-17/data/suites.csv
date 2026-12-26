@@ -1,0 +1,28 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"**Acceptance criterion:** AC2: test.parent / password gives tabs Malak and Hamza (child-tab-s32, child-tab-s33)
+
+**Expected:** Tabs Malak and Hamza shown and switchable
+
+**Actual:** Tabs Malak and Hamza shown and switchable
+
+**Account:** test.parent
+
+**Data:** Malak s32, Hamza s33","45000","05-ma77-login-two-children-tabs","","2026-12-27","passed","2026-12-27","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC1: khaled.mahmoud / password gives Home for Omar
+
+**Expected:** Home screen for Omar opens
+
+**Actual:** Home screen for Omar opens
+
+**Account:** khaled.mahmoud
+
+**Data:** Omar (s1)","45000","04-ma77-login-single-child","","2026-12-27","passed","2026-12-27","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC3: wrong password gives an error and stays on login
+
+**Expected:** Error is shown and the login screen stays
+
+**Actual:** Error is shown and the login screen stays
+
+**Account:** khaled.mahmoud
+
+**Data:** Wrong password","45000","06-ma77-login-wrong-password","","2026-12-27","passed","2026-12-27","","Mobile UI (Maestro)","",""
