@@ -1,0 +1,34 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"**Acceptance criterion:** AC3: wrong password gives an error and stays on login
+
+**Expected:** Error 'Wrong username or password.' and login screen stays
+
+**Actual:** Error shown, login screen stayed, no home screen
+
+**Notes:** Maestro on Android emulator against test backend :3100
+
+**Account:** khaled.mahmoud
+
+**Data:** wrong password","45000","06-ma77-login-wrong-password","","2026-12-27","passed","2026-12-27","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC1: khaled.mahmoud / password gives Home for Omar
+
+**Expected:** Home opens for Omar, no child tabs
+
+**Actual:** Home opened for Omar, no child tabs
+
+**Notes:** Maestro on Android emulator against test backend :3100
+
+**Account:** khaled.mahmoud
+
+**Data:** Omar (s1)","45000","04-ma77-login-single-child","","2026-12-27","passed","2026-12-27","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC2: test.parent / password gives tabs Malak and Hamza (child-tab-s32, child-tab-s33)
+
+**Expected:** Tabs Malak and Hamza shown and switching changes the child
+
+**Actual:** Both tabs shown; Malak Test and Hamza Test each opened
+
+**Notes:** Maestro on Android emulator against test backend :3100
+
+**Account:** test.parent
+
+**Data:** Malak s32, Hamza s33","45000","05-ma77-login-child-tabs","","2026-12-27","passed","2026-12-27","","Mobile UI (Maestro)","",""
