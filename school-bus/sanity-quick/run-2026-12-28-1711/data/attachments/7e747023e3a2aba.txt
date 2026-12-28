@@ -1,0 +1,11 @@
+K1 passed: Fewer than 1 in 100 messages get lost
+K2 passed: More than 99 in 100 replies hold the right information
+K3 passed: Bus positions: 95 of 100 are saved within half a second
+K4 passed: Parent app: 95 of 100 refreshes are answered within half a second
+K5 passed: Login: 95 of 100 people are in within half a second
+436 messages, 0 lost
+gps: 30 sent, half within 9 ms, 95 of 100 within 16 ms, slowest 16 ms
+parent children: 120 sent, half within 12 ms, 95 of 100 within 19 ms, slowest 27 ms
+parent notifications: 120 sent, half within 14 ms, 95 of 100 within 19 ms, slowest 26 ms
+parent announcements: 120 sent, half within 13 ms, 95 of 100 within 17 ms, slowest 22 ms
+login: 46 sent, half within 65 ms, 95 of 100 within 72 ms, slowest 73 ms

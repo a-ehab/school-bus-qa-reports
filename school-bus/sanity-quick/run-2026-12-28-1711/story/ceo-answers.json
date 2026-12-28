@@ -1,0 +1,353 @@
+[
+ {
+  "question": "Which bus does Adam Sanity ride?",
+  "seconds": 2.4,
+  "answers": [
+   {
+    "tool": "student",
+    "args": {
+     "name": "Adam Sanity"
+    },
+    "text": "Adam Sanity is in Grade 1B and rides BUS-99. Last record: picked up today at 7:30 AM.",
+    "blocks": [
+     {
+      "type": "table",
+      "title": "Last rides",
+      "columns": [
+       "Day",
+       "Trip",
+       "Result",
+       "Time",
+       "Reason"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "Tue 15 Dec",
+         "Morning",
+         "Picked up",
+         "7:30 AM",
+         "-"
+        ]
+       }
+      ],
+      "total": 1
+     }
+    ]
+   }
+  ],
+  "reply": "Adam Sanity rides BUS-99, the Sanity Route. He is in Grade 1B and was picked up this morning at 7:30 AM.",
+  "reader": "claude",
+  "askedAt": "2026-12-15T05:30:00.000Z"
+ },
+ {
+  "question": "Who is the monitor of bus 99?",
+  "seconds": 2.8,
+  "answers": [
+   {
+    "tool": "staff",
+    "args": {
+     "busId": "BUS-99"
+    },
+    "text": "BUS-99: monitor Sanity Monitor.",
+    "blocks": [
+     {
+      "type": "table",
+      "title": "Staff",
+      "columns": [
+       "Name",
+       "Job",
+       "Bus",
+       "Phone"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "Sanity Monitor",
+         "Monitor",
+         "BUS-99",
+         "+20 100 555 0100"
+        ]
+       }
+      ],
+      "total": 1
+     }
+    ]
+   }
+  ],
+  "reply": "The monitor of BUS-99 is listed as Sanity Monitor, and the work phone number is +20 100 555 0100. The staff list shows no driver for this bus, so it is worth checking whether one still needs to be assigned or recorded.",
+  "reader": "claude",
+  "askedAt": "2026-12-15T05:30:00.000Z"
+ },
+ {
+  "question": "Give me the details of bus 99",
+  "seconds": 5.5,
+  "answers": [
+   {
+    "tool": "buses",
+    "args": {
+     "busId": "BUS-99"
+    },
+    "text": "BUS-99 runs the Sanity Route route with 3 students on 20 seats. The driver is Adel Fawzy and the monitor is Sanity Monitor.",
+    "blocks": [
+     {
+      "type": "stats",
+      "items": [
+       {
+        "label": "Students",
+        "value": "3"
+       },
+       {
+        "label": "Seats",
+        "value": "20"
+       },
+       {
+        "label": "Free seats",
+        "value": "17",
+        "tone": "ok"
+       }
+      ]
+     },
+     {
+      "type": "table",
+      "title": "Bus details",
+      "columns": [
+       "Item",
+       "Value"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "Model",
+         "Toyota Coaster"
+        ]
+       },
+       {
+        "cells": [
+         "Plate",
+         "QA 99"
+        ]
+       },
+       {
+        "cells": [
+         "Driver",
+         "Adel Fawzy · +20 122 000 0111"
+        ]
+       },
+       {
+        "cells": [
+         "Monitor",
+         "Sanity Monitor · +20 100 555 0100"
+        ]
+       },
+       {
+        "cells": [
+         "Wheelchair ramp",
+         "No"
+        ]
+       }
+      ],
+      "total": 5
+     }
+    ]
+   },
+   {
+    "tool": "route",
+    "args": {
+     "busId": "BUS-99"
+    },
+    "text": "BUS-99 runs the Sanity Route route with 3 stops, from Sanity Area to Sanity Area, then school.",
+    "blocks": [
+     {
+      "type": "table",
+      "title": "Stops of BUS-99",
+      "columns": [
+       "Stop",
+       "Area",
+       "Student",
+       "Grade"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "1",
+         "Sanity Area",
+         "Adam Sanity",
+         "Grade 1B"
+        ]
+       },
+       {
+        "cells": [
+         "2",
+         "Sanity Area",
+         "Basma Sanity",
+         "Grade 1B"
+        ]
+       },
+       {
+        "cells": [
+         "3",
+         "Sanity Area",
+         "Karim Sanity",
+         "Grade 1B"
+        ]
+       }
+      ],
+      "total": 3
+     }
+    ]
+   },
+   {
+    "tool": "trips",
+    "args": {
+     "busId": "BUS-99"
+    },
+    "text": "2 trips for BUS-99 today: 1 finished, 1 not started.",
+    "blocks": [
+     {
+      "type": "table",
+      "title": "Trips",
+      "columns": [
+       "Bus",
+       "Day",
+       "Trip",
+       "Status",
+       "Started",
+       "Ended"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "BUS-99",
+         "Tue 15 Dec",
+         "Morning",
+         "Finished",
+         "7:30 AM",
+         "7:30 AM"
+        ]
+       },
+       {
+        "cells": [
+         "BUS-99",
+         "Tue 15 Dec",
+         "Afternoon",
+         "Not started",
+         "-",
+         "-"
+        ]
+       }
+      ],
+      "total": 2
+     }
+    ]
+   },
+   {
+    "tool": "problems",
+    "args": {
+     "busId": "BUS-99"
+    },
+    "text": "No problems were reported for BUS-99.",
+    "blocks": []
+   }
+  ],
+  "reply": "BUS-99 is a Toyota Coaster, plate QA 99, running the Sanity Route. It has 3 students on 20 seats, all in Grade 1B, and no wheelchair ramp. The driver is Adel Fawzy (+20 122 000 0111) and the monitor is Sanity Monitor (+20 100 555 0100). This corrects my previous answer, where I said no driver was listed.\n\nThis morning's trip is marked finished, the afternoon trip has not started, and there are no open problems. However, the morning trip shows the same start and end time, 7:30 AM, which is not realistic for a route with 3 stops. The \"Sanity\" names also suggest this could be a test bus, but that is only a guess. I suggest asking your transport team whether BUS-99 is a real bus, so it does not distort your figures.",
+  "reader": "claude",
+  "askedAt": "2026-12-15T05:30:00.000Z"
+ },
+ {
+  "question": "Was Adam Sanity picked up this morning?",
+  "seconds": 4,
+  "answers": [
+   {
+    "tool": "student",
+    "args": {
+     "name": "Adam Sanity"
+    },
+    "text": "Adam Sanity is in Grade 1B and rides BUS-99. Last record: picked up today at 7:30 AM.",
+    "blocks": [
+     {
+      "type": "table",
+      "title": "Last rides",
+      "columns": [
+       "Day",
+       "Trip",
+       "Result",
+       "Time",
+       "Reason"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "Tue 15 Dec",
+         "Morning",
+         "Picked up",
+         "7:30 AM",
+         "-"
+        ]
+       }
+      ],
+      "total": 1
+     }
+    ]
+   },
+   {
+    "tool": "attendance",
+    "args": {
+     "busId": "BUS-99",
+     "kind": "pickup"
+    },
+    "text": "2 of 3 rides for BUS-99 went as planned today and 1 was missed.",
+    "blocks": [
+     {
+      "type": "stats",
+      "items": [
+       {
+        "label": "Rides done",
+        "value": "2",
+        "tone": "ok"
+       },
+       {
+        "label": "Missed",
+        "value": "1",
+        "tone": "warn"
+       },
+       {
+        "label": "Told us in advance",
+        "value": "0"
+       }
+      ]
+     },
+     {
+      "type": "table",
+      "title": "Missed students",
+      "columns": [
+       "Student",
+       "Grade",
+       "Bus",
+       "Day",
+       "Trip",
+       "Reason"
+      ],
+      "rows": [
+       {
+        "cells": [
+         "Karim Sanity",
+         "Grade 1B",
+         "BUS-99",
+         "Tue 15 Dec",
+         "Morning",
+         "-"
+        ],
+        "tone": "warn"
+       }
+      ],
+      "total": 1
+     }
+    ]
+   }
+  ],
+  "reply": "Yes, Adam Sanity is recorded as picked up by BUS-99 at 7:30 AM today. It is the only ride on record for him. However, the trip also shows 7:30 AM as both its start and end, so the exact time may not be reliable.\n\nOn the same trip, Karim Sanity, also in Grade 1B, was marked as missed. No reason was recorded, and his parents had not said in advance that he would not ride. I suggest asking the monitor to confirm both boys' records and checking with Karim's family.",
+  "reader": "claude",
+  "askedAt": "2026-12-15T05:30:00.000Z"
+ }
+]

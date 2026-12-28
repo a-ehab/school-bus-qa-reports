@@ -1,0 +1,19 @@
+D1 passed: 4 of 4 answers got all their marks from the AI examiner
+D2 passed: Right records, question 1: 10 of 10 (needs 10)
+D2 passed: Right records, question 2: 10 of 10 (needs 10)
+D2 passed: Right records, question 3: 10 of 10 (needs 10)
+D2 passed: Right records, question 4: 10 of 10 (needs 10)
+D3 passed: Only the truth, question 1: 10 of 10 (needs 8)
+D3 passed: Only the truth, question 2: 10 of 10 (needs 8)
+D3 passed: Only the truth, question 3: 10 of 10 (needs 8)
+D3 passed: Only the truth, question 4: 10 of 10 (needs 8)
+D4 passed: To the point, question 1: 7.5 of 10 (needs 7)
+D4 passed: To the point, question 2: 7.5 of 10 (needs 7)
+D4 passed: To the point, question 3: 9.5 of 10 (needs 7)
+D4 failed: To the point, question 4: 5.5 of 10 (needs 7) (The score is 0.55 because, while the response partly addresses whether Adam Sanity was picked up this morning, much of it is off-target. It brings in details about another child, Karim, including his grade, the lack of a recorded reason for him being missed, whether his parents gave advance notice and a suggestion to check with his family. It also mentions Adam's grade, which doesn't help answer the pickup question. Removing these details would raise the score, leaving a focused answer about Adam's pickup.)
+D5 passed: Right answer, question 1: 10 of 10 (needs 7)
+D5 passed: Right answer, question 2: 10 of 10 (needs 7)
+D5 passed: Right answer, question 3: 10 of 10 (needs 7)
+D5 passed: Right answer, question 4: 10 of 10 (needs 7)
+D6 passed: A wrong answer that was planted on purpose got a low mark: only the truth 3.3 of 10, right answer 0 of 10
+Examiner claude-sonnet-5-6, 21 s, 0.1767 USD, 40612 tokens read and 9545 written

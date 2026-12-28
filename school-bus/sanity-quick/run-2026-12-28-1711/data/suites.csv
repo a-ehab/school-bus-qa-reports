@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"9 hard and 10 soft checks. A failed hard check stops the whole run. A failed soft check is noted and the run goes on.","20430","1. The CEO asks about the new student, monitor and bus","Sanity suite","2026-12-28","passed","2026-12-28","","CEO assistant","",""
+"0 hard and 18 soft checks. A failed hard check stops the whole run. A failed soft check is noted and the run goes on.","27944","2. An AI examiner marks Claude's four answers","Sanity suite","2026-12-28","failed","2026-12-28","","CEO assistant","",""
+"2 hard and 3 soft checks. A failed hard check stops the whole run. A failed soft check is noted and the run goes on.","63458","3. A busy morning: 10 buses and 40 parents at the same time","Sanity suite","2026-12-28","passed","2026-12-28","","School server","",""
