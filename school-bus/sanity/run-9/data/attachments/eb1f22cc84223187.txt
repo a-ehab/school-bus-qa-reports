@@ -1,0 +1,53 @@
+Running on qa-api34
+ > Flow monitor-1-start
+Launch app "com.aehab.schoolbusmonitor" with clear state... COMPLETED
+Run ../../.maestro/subflows/use-local-server.yaml...
+  Run flow when ".*isn't responding.*" is visible...
+  Run flow when ".*isn't responding.*" is visible... SKIPPED
+  Scrolling DOWN until id: backend-mode-server is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+  Tap on id: backend-mode-server... COMPLETED
+  Tap on id: backend-url... COMPLETED
+  Erase 60 characters... COMPLETED
+  Input text http://localhost:3100... COMPLETED
+  Hide Keyboard... COMPLETED
+  Scrolling DOWN until id: backend-save is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+  Tap on (Optional) id: backend-save... COMPLETED
+  Assert that ".*localhost:3100.*", id: backend-current is visible... COMPLETED
+  Scrolling UP until id: login-submit is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+Run ../../.maestro/subflows/use-local-server.yaml... COMPLETED
+Tap on id: login-username... COMPLETED
+Erase 40 characters... COMPLETED
+Input text sanity.monitor... COMPLETED
+Tap on id: login-password... COMPLETED
+Erase 40 characters... COMPLETED
+Input text ${PASSWORD}... COMPLETED
+Hide Keyboard... COMPLETED
+Scrolling DOWN until id: login-submit is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+Tap on id: login-submit... COMPLETED
+M1 HARD | After login the assigned bus is BUS-99... COMPLETED
+M2 SOFT | The bus card shows the plate set by the admin... WARNED
+
+
+ Warning: Assertion is false: "QA 99", Child of: id: bus-card is visible
+M2 SOFT | The bus card shows the driver set by the admin... WARNED
+
+
+ Warning: Assertion is false: ".*Adel Fawzy.*", Child of: id: bus-card is visible
+Scrolling DOWN until id: bus-confirm is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+Tap on id: bus-confirm... COMPLETED
+M3 HARD | The morning pickup is Open now... COMPLETED
+M4 SOFT | The pickup card says 3 students... COMPLETED
+M5 SOFT | The drop-off is locked until its start time... COMPLETED
+Scrolling DOWN until id: trips-start is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+Tap on id: trips-start... COMPLETED
+Tap on id: safety-check-0... COMPLETED
+Tap on id: safety-check-1... COMPLETED
+Tap on id: safety-check-2... COMPLETED
+Tap on id: safety-check-3... COMPLETED
+Scrolling DOWN until id: safety-start is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+Tap on id: safety-start... COMPLETED
+M6 HARD | The trip starts with 0 of 3 picked up... COMPLETED
+M8 SOFT | The counter says 3 to go... COMPLETED
+M7 HARD | Adam is in the student list... COMPLETED
+M7 HARD | Basma is in the student list... COMPLETED
+M7 HARD | Karim is in the student list... COMPLETED

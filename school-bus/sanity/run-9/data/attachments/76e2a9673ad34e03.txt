@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ok 1 web\part.js:21:3 › Admin web: create the bus, the monitor and 3 students (7.5s)
+
+  1 passed (9.8s)
