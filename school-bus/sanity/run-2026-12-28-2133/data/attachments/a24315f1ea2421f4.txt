@@ -1,0 +1,11 @@
+K1 passed: http_req_failed below 1 %: requests that got an error or no answer
+K2 passed: checks above 99 %: answers that hold the right data
+K3 passed: p95 below 500 ms, bus position: 95 of 100 requests were at least this fast
+K4 passed: p95 below 500 ms, parent app: the same for its three requests
+K5 passed: p95 below 500 ms, login: the same for logging in
+436 requests, 0 failed
+gps: 30 sent, median 9 ms, p95 16 ms, max 21 ms
+parent children: 120 sent, median 15 ms, p95 25 ms, max 91 ms
+parent notifications: 120 sent, median 15 ms, p95 28 ms, max 78 ms
+parent announcements: 120 sent, median 15 ms, p95 28 ms, max 81 ms
+login: 46 sent, median 68 ms, p95 75 ms, max 79 ms
