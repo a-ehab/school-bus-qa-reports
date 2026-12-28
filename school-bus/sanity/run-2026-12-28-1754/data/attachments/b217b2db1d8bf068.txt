@@ -1,0 +1,48 @@
+Running on qa-api34
+ > Flow parent-1-trip
+Run parent-login.yaml...
+  Launch app "com.aehab.schoolbusparent" with clear state... COMPLETED
+  Run ../../parent-app/.maestro/subflows/use-local-server.yaml...
+    Run flow when ".*isn't responding.*" is visible...
+    Run flow when ".*isn't responding.*" is visible... SKIPPED
+    Scrolling DOWN until id: backend-mode-server is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+    Tap on id: backend-mode-server... COMPLETED
+    Tap on id: backend-url... COMPLETED
+    Erase 60 characters... COMPLETED
+    Input text http://localhost:3100... COMPLETED
+    Hide Keyboard... COMPLETED
+    Scrolling DOWN until id: backend-save is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+    Tap on (Optional) id: backend-save... COMPLETED
+    Assert that ".*localhost:3100.*", id: backend-current is visible... COMPLETED
+    Scrolling UP until id: login-submit is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+  Run ../../parent-app/.maestro/subflows/use-local-server.yaml... COMPLETED
+  Tap on id: login-username... COMPLETED
+  Erase 40 characters... COMPLETED
+  Input text ${LOGIN}... COMPLETED
+  Tap on id: login-password... COMPLETED
+  Erase 40 characters... COMPLETED
+  Input text ${PASSWORD}... COMPLETED
+  Hide Keyboard... COMPLETED
+  Scrolling DOWN until id: login-submit is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+  Tap on id: login-submit... COMPLETED
+Run parent-login.yaml... COMPLETED
+P1 HARD | ${FIRST}'s parent logs in and the home screen opens... COMPLETED
+P2 HARD | The parent sees their own child, ${FIRST}... COMPLETED
+P2 HARD | The parent of ${FIRST} does not see ${OTHER1}... COMPLETED
+P2 HARD | The parent of ${FIRST} does not see ${OTHER2}... COMPLETED
+P3 HARD | The status is Bus on the way (${FIRST})... COMPLETED
+P8 SOFT | Track the bus shows while the trip runs (${FIRST})... COMPLETED
+Scrolling DOWN until id: trip-pickup-status is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+P7 SOFT | The pickup row says stop ${STOP} (${FIRST})... COMPLETED
+Scrolling DOWN until id: home-monitor-name is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+P4 HARD | The monitor shown is Sanity Monitor (${FIRST})... COMPLETED
+Scrolling DOWN until id: home-message-monitor is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+Tap on id: home-message-monitor... COMPLETED
+P6 SOFT | The chat header names the monitor and the bus (${FIRST})... COMPLETED
+P6 SOFT | The chat header names the child (${FIRST})... COMPLETED
+Tap on id: thread-input... COMPLETED
+Input text Hello from the parent of ${FIRST}... COMPLETED
+Hide Keyboard... COMPLETED
+Tap on id: thread-send... COMPLETED
+Assert that "Hello.*", id: thread-input is not visible... COMPLETED
+P5 HARD | The message from ${FIRST}'s parent shows in the chat... COMPLETED

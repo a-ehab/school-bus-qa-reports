@@ -1,0 +1,73 @@
+Running on qa-api34
+ > Flow monitor-2-finish
+Launch app "com.aehab.schoolbusmonitor" without stopping app... COMPLETED
+Assert that id: tab-list|lock-password is visible... COMPLETED
+Tap on id: tab-list|lock-password... COMPLETED
+Run flow when id: lock-password is visible...
+Run flow when id: lock-password is visible... SKIPPED
+Run reply.yaml...
+  Tap on id: tab-messages... COMPLETED
+  Assert that id: thread-${SID} is visible... COMPLETED
+  M10 SOFT | The unread dot shows on ${FIRST}'s chat before it is opened... COMPLETED
+  Tap on id: thread-${SID}... COMPLETED
+  M9 HARD | The message from ${FIRST}'s parent arrived... COMPLETED
+  Tap on id: chat-input... COMPLETED
+  Input text Hello parent of ${FIRST}, from the bus... COMPLETED
+  Hide Keyboard... COMPLETED
+  Tap on id: chat-send... COMPLETED
+  Assert that "Hello.*", id: chat-input is not visible... COMPLETED
+  M11 HARD | The reply to ${FIRST}'s parent shows in the chat... COMPLETED
+  Tap on id: header-back... COMPLETED
+Run reply.yaml... COMPLETED
+Run reply.yaml...
+  Tap on id: tab-messages... COMPLETED
+  Assert that id: thread-${SID} is visible... COMPLETED
+  M10 SOFT | The unread dot shows on ${FIRST}'s chat before it is opened... COMPLETED
+  Tap on id: thread-${SID}... COMPLETED
+  M9 HARD | The message from ${FIRST}'s parent arrived... COMPLETED
+  Tap on id: chat-input... COMPLETED
+  Input text Hello parent of ${FIRST}, from the bus... COMPLETED
+  Hide Keyboard... COMPLETED
+  Tap on id: chat-send... COMPLETED
+  Assert that "Hello.*", id: chat-input is not visible... COMPLETED
+  M11 HARD | The reply to ${FIRST}'s parent shows in the chat... COMPLETED
+  Tap on id: header-back... COMPLETED
+Run reply.yaml... COMPLETED
+Run reply.yaml...
+  Tap on id: tab-messages... COMPLETED
+  Assert that id: thread-${SID} is visible... COMPLETED
+  M10 SOFT | The unread dot shows on ${FIRST}'s chat before it is opened... COMPLETED
+  Tap on id: thread-${SID}... COMPLETED
+  M9 HARD | The message from ${FIRST}'s parent arrived... COMPLETED
+  Tap on id: chat-input... COMPLETED
+  Input text Hello parent of ${FIRST}, from the bus... COMPLETED
+  Hide Keyboard... COMPLETED
+  Tap on id: chat-send... COMPLETED
+  Assert that "Hello.*", id: chat-input is not visible... COMPLETED
+  M11 HARD | The reply to ${FIRST}'s parent shows in the chat... COMPLETED
+  Tap on id: header-back... COMPLETED
+Run reply.yaml... COMPLETED
+Tap on id: tab-list... COMPLETED
+Scrolling DOWN until id: mark-a-${ADAM_ID} is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+Tap on id: mark-a-${ADAM_ID}... COMPLETED
+Scrolling DOWN until id: student-status-${ADAM_ID} is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering enabled... COMPLETED
+M13 SOFT | Adam is labelled Picked up... COMPLETED
+Scrolling DOWN until id: mark-a-${BASMA_ID} is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+Tap on id: mark-a-${BASMA_ID}... COMPLETED
+Scrolling DOWN until id: student-status-${BASMA_ID} is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering enabled... COMPLETED
+M13 SOFT | Basma is labelled Picked up... COMPLETED
+Scrolling DOWN until id: mark-b-${KARIM_ID} is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+Tap on id: mark-b-${KARIM_ID}... COMPLETED
+Scrolling DOWN until id: student-status-${KARIM_ID} is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+M13 SOFT | Karim is labelled Missed... COMPLETED
+Scrolling UP until id: list-progress-text is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+M12 HARD | After marking: 2 of 3 picked up, 1 missed... COMPLETED
+Scrolling DOWN until id: list-end is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+Tap on id: list-end... COMPLETED
+Tap on id: end-check-a... COMPLETED
+Tap on id: end-check-b... COMPLETED
+Tap on id: end-confirm... COMPLETED
+M14 HARD | The summary shows 2 picked up... COMPLETED
+M14 HARD | The summary shows 1 missed... COMPLETED
+M15 SOFT | The summary says the trip is synced to the school... COMPLETED
+M16 SOFT | No warning about students who were not marked... COMPLETED
