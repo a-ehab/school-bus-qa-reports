@@ -1,0 +1,35 @@
+Running on qa-api34
+ > Flow parent-2-after
+Run parent-login.yaml...
+  Launch app "com.aehab.schoolbusparent" with clear state... COMPLETED
+  Run ../../parent-app/.maestro/subflows/use-local-server.yaml...
+    Run flow when ".*isn't responding.*" is visible...
+    Run flow when ".*isn't responding.*" is visible... SKIPPED
+    Scrolling DOWN until id: backend-mode-server is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+    Tap on id: backend-mode-server... COMPLETED
+    Tap on id: backend-url... COMPLETED
+    Erase 60 characters... COMPLETED
+    Input text http://localhost:3100... COMPLETED
+    Hide Keyboard... COMPLETED
+    Scrolling DOWN until id: backend-save is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+    Tap on (Optional) id: backend-save... COMPLETED
+    Assert that ".*localhost:3100.*", id: backend-current is visible... COMPLETED
+    Scrolling UP until id: login-submit is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+  Run ../../parent-app/.maestro/subflows/use-local-server.yaml... COMPLETED
+  Tap on id: login-username... COMPLETED
+  Erase 40 characters... COMPLETED
+  Input text ${LOGIN}... COMPLETED
+  Tap on id: login-password... COMPLETED
+  Erase 40 characters... COMPLETED
+  Input text ${PASSWORD}... COMPLETED
+  Hide Keyboard... COMPLETED
+  Scrolling DOWN until id: login-submit is visible with speed 40, visibility percentage 100%, timeout 20000 ms, with centering disabled... COMPLETED
+  Tap on id: login-submit... COMPLETED
+Run parent-login.yaml... COMPLETED
+P9 HARD | After the trip Adam's status is At school... COMPLETED
+P11 SOFT | The line under the status says when Adam was picked up... COMPLETED
+Tap on id: tab-alerts... COMPLETED
+P12 SOFT | The alerts tab says Adam was picked up... COMPLETED
+Tap on id: tab-chat... COMPLETED
+Tap on id: chat-open-${ADAM_ID}... COMPLETED
+P10 HARD | The monitor's reply is in the chat... COMPLETED
