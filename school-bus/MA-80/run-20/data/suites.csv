@@ -1,0 +1,87 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"**Acceptance criterion:** Rule: lock once child is on the bus (open guess)
+
+**Expected:** Not this morning is refused for a parent while pickup runs; skip is not
+
+**Actual:** Matched
+
+**Notes:** API only: the lock timing, field limit and past dates cannot be reached through the screens
+
+**Account:** khaled.mahmoud / mona.salah","1000","MA-80-TC06 not this morning is refused for a parent while the pickup runs, skip is not","","2026-12-29","passed","2026-12-29","","API","",""
+"","400","MA-80 parent plan for today > MA-80-TC07 not this morning is accepted again after the pickup ends","","2026-12-29","passed","2026-12-29","","test/parent-plan.test.ts","test/parent-plan.test.ts",""
+"**Acceptance criterion:** AC4: Next day -> back to normal
+
+**Expected:** A skip applies to its date only; next day riding as normal
+
+**Actual:** Matched
+
+**Notes:** Server-side check of the flow
+
+**Account:** khaled.mahmoud / mona.salah","1000","MA-80-TC09 the plan applies to that date only: the next day the child rides as normal","","2026-12-29","passed","2026-12-29","","API","",""
+"**Acceptance criterion:** Rule: today only; address limit
+
+**Expected:** Address over 300 characters and past dates are rejected
+
+**Actual:** Matched
+
+**Notes:** API only: the lock timing, field limit and past dates cannot be reached through the screens
+
+**Account:** khaled.mahmoud / mona.salah","1000","MA-80-TC08 an address longer than 300 characters is rejected and a plan is never saved for a past day","","2026-12-29","passed","2026-12-29","","API","",""
+"**Acceptance criterion:** AC3: Child already picked up, try skip -> option disabled with reason
+
+**Expected:** Skip and not-this-morning disabled with 'already on the bus' reason
+
+**Actual:** Both options disabled with the reason; riding as normal enabled
+
+**Account:** khaled.mahmoud
+
+**Trip:** BUS-14 pickup","50000","06-plan-locked-on-bus","","2026-12-29","passed","2026-12-29","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC1: Save skip -> Home shows 'Skipping school today'; monitor list dims child
+
+**Expected:** Home says 'Skipping school today' and the monitor's notes list the skip flag
+
+**Actual:** Home showed 'Skipping school today'; monitor notes had flag skip
+
+**Account:** khaled.mahmoud
+
+**Child:** Omar (s1)
+
+**Bus:** BUS-14","50000","04-plan-skip","","2026-12-29","passed","2026-12-29","","Mobile UI (Maestro)","",""
+"","393","MA-80 parent plan for today > MA-80-TC06 not this morning is refused for a parent while the pickup runs, skip is not","","2026-12-29","passed","2026-12-29","","test/parent-plan.test.ts","test/parent-plan.test.ts",""
+"","378","MA-80 parent plan for today > MA-80-TC09 the plan applies to that date only: the next day the child rides as normal","","2026-12-29","passed","2026-12-29","","test/parent-plan.test.ts","test/parent-plan.test.ts",""
+"","717","MA-80 parent plan for today > MA-80-TC05 skip is saved, the monitor is told and the admin sees the parent note","","2026-12-29","passed","2026-12-29","","test/parent-plan.test.ts","test/parent-plan.test.ts",""
+"","340","MA-80 parent plan for today > MA-80-TC08 an address longer than 300 characters is rejected and a plan is never saved for a past day","","2026-12-29","passed","2026-12-29","","test/parent-plan.test.ts","test/parent-plan.test.ts",""
+"**Acceptance criterion:** Rule: lock timing
+
+**Expected:** Not this morning is accepted again after the pickup ends
+
+**Actual:** Matched
+
+**Notes:** API only: the lock timing, field limit and past dates cannot be reached through the screens
+
+**Account:** khaled.mahmoud / mona.salah","1000","MA-80-TC07 not this morning is accepted again after the pickup ends","","2026-12-29","passed","2026-12-29","","API","",""
+"**Acceptance criterion:** AC2: Save other address -> monitor drop-off card shows address
+
+**Expected:** Sheet closes, plan stays riding as normal, monitor notes carry the address
+
+**Actual:** Plan stayed 'Riding as normal'; monitor notes had the address
+
+**Account:** khaled.mahmoud
+
+**Address:** Aunt Hoda, 3 Road 200, Maadi","50000","05-plan-other-address","","2026-12-29","passed","2026-12-29","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC1: Save skip -> monitor and admin told
+
+**Expected:** Skip is saved; monitor gets notice, chat notice; admin sees the parent note
+
+**Actual:** Matched
+
+**Notes:** Server-side check of the flow
+
+**Account:** khaled.mahmoud / mona.salah","1000","MA-80-TC05 skip is saved, the monitor is told and the admin sees the parent note","","2026-12-29","passed","2026-12-29","","API","",""
+"**Acceptance criterion:** AC4: Next day -> back to riding as normal
+
+**Expected:** Next day Home shows 'Riding as normal'
+
+**Actual:** Home showed 'Riding as normal' on the next day
+
+**Account:** khaled.mahmoud","50000","07-plan-resets-next-day","","2026-12-29","passed","2026-12-29","","Mobile UI (Maestro)","",""
