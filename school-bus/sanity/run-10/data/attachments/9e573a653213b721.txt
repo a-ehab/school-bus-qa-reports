@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ok 1 web\part.js:21:3 › CEO assistant: answers about the new student, monitor and bus (15.0s)
+
+  1 passed (16.0s)
