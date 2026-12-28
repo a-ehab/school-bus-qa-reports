@@ -1,0 +1,79 @@
+{
+ "buses": 10,
+ "parents": 40,
+ "seconds": 45,
+ "limit_ms": 500,
+ "sent": 435,
+ "kinds": [
+  {
+   "name": "gps",
+   "med": 8.2058,
+   "p(95)": 25.962449999999947,
+   "p(99)": 47.57102200000002,
+   "max": 53.0138,
+   "count": 30,
+   "min": 7.0874
+  },
+  {
+   "name": "parent children",
+   "min": 8.0224,
+   "med": 11.8582,
+   "p(95)": 16.24947,
+   "p(99)": 42.21108100000005,
+   "max": 70.9591,
+   "count": 120
+  },
+  {
+   "name": "parent notifications",
+   "min": 2.6816,
+   "med": 12.378599999999999,
+   "p(95)": 16.48125,
+   "p(99)": 46.455310000000054,
+   "max": 73.4848,
+   "count": 120
+  },
+  {
+   "name": "parent announcements",
+   "count": 120,
+   "min": 2.8867,
+   "med": 11.5705,
+   "p(95)": 15.920509999999998,
+   "p(99)": 43.26498100000006,
+   "max": 61.6861
+  },
+  {
+   "name": "login",
+   "p(95)": 63.95638,
+   "p(99)": 66.73196800000001,
+   "max": 68.6065,
+   "count": 45,
+   "min": 60.6632,
+   "med": 61.8338
+  }
+ ],
+ "lost": 0,
+ "answers_checked": 315,
+ "answers_wrong": 0,
+ "answers": [
+  {
+   "name": "logged in (200)",
+   "passes": 45,
+   "fails": 0
+  },
+  {
+   "name": "gps saved (201)",
+   "passes": 30,
+   "fails": 0
+  },
+  {
+   "name": "parent sees a running trip",
+   "passes": 120,
+   "fails": 0
+  },
+  {
+   "name": "parent lists load (200)",
+   "passes": 120,
+   "fails": 0
+  }
+ ]
+}

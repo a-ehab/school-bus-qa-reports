@@ -1,0 +1,893 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "seconds": 17,
+ "cost_usd": 0.1588,
+ "tokens": [
+  35649,
+  8754
+ ],
+ "questions": [
+  {
+   "question": "Which bus does Adam Sanity ride?",
+   "answer": "Adam Sanity rides BUS-99, the Sanity Route. He is in Grade 1B, and he was picked up this morning at 7:30 AM.",
+   "expected": "Adam Sanity rides BUS-99.",
+   "seconds": 2.6,
+   "lookups": [
+    {
+     "tool": "student",
+     "args": {
+      "name": "Adam Sanity"
+     },
+     "text": "Adam Sanity is in Grade 1B and rides BUS-99. Last record: picked up today at 7:30 AM."
+    }
+   ],
+   "records": [
+    "Today is Tuesday 15 December 2026 and the time is 07:30.",
+    "Adam Sanity is in Grade 1B and rides BUS-99. Last record: picked up today at 7:30 AM.",
+    "Adam Sanity, Last rides: Day = Tue 15 Dec, Trip = Morning, Result = Picked up, Time = 7:30 AM, Reason = -",
+    "Adam Sanity, Last rides: 1 in total"
+   ],
+   "marks": {
+    "records": {
+     "check": "D2",
+     "metric": "Tool Correctness",
+     "limit": 1.0,
+     "score": 1.0,
+     "reason": "Claude looked in: student. The right place: student.",
+     "details": [],
+     "seconds": 0.0,
+     "cost": 0,
+     "tokens": [
+      0,
+      0
+     ],
+     "passed": true,
+     "tries": [
+      1.0
+     ]
+    },
+    "truth": {
+     "check": "D3",
+     "metric": "Faithfulness",
+     "limit": 0.8,
+     "score": 1.0,
+     "reason": "There are no contradictions, meaning the answer is fully faithful to the school's records. Great work!",
+     "details": [
+      {
+       "text": "Adam Sanity rides BUS-99.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "BUS-99 is the Sanity Route.",
+       "verdict": "borderline",
+       "reason": "The school's records only states that Adam Sanity rides BUS-99; it does not say that BUS-99 is called the Sanity Route."
+      },
+      {
+       "text": "Adam Sanity is in Grade 1B.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "Adam Sanity was picked up this morning at 7:30 AM.",
+       "verdict": "yes",
+       "reason": ""
+      }
+     ],
+     "seconds": 6.5,
+     "cost": 0.012223999999999999,
+     "tokens": [
+      3527,
+      517
+     ],
+     "passed": true,
+     "tries": [
+      1.0
+     ]
+    },
+    "focus": {
+     "check": "D4",
+     "metric": "Answer Relevancy",
+     "limit": 0.5,
+     "average": true,
+     "score": 0.5,
+     "reason": "Although the answer touches on Adam's bus question, it also includes details about his grade level and this morning's pickup time, neither of which helps identify which bus he rides. Leaving out those extras and sticking to the bus would raise the score.",
+     "details": [
+      {
+       "text": "Adam Sanity rides BUS-99.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "BUS-99 is the Sanity Route.",
+       "verdict": "borderline",
+       "reason": "It names the route of the bus, which is supporting information about which bus Adam rides."
+      },
+      {
+       "text": "Adam Sanity is in Grade 1B.",
+       "verdict": "no",
+       "reason": "Adam's grade level does not help identify which bus he rides."
+      },
+      {
+       "text": "Adam Sanity was picked up this morning at 7:30 AM.",
+       "verdict": "no",
+       "reason": "The pickup time this morning does not address which bus Adam rides."
+      }
+     ],
+     "seconds": 4.3,
+     "cost": 0.00803,
+     "tokens": [
+      2480,
+      307
+     ],
+     "passed": true,
+     "tries": [
+      0.5
+     ]
+    },
+    "right": {
+     "check": "D5",
+     "metric": "G-Eval",
+     "limit": 0.7,
+     "score": 1.0,
+     "reason": "The answer states the only fact required by the correct answer, that Adam Sanity rides BUS-99, and nothing contradicts it. The added details about the Sanity Route name, Grade 1B and the 7:30 AM pickup are extra information, which the evaluation steps say should not be penalized.",
+     "details": [],
+     "seconds": 1.5,
+     "cost": 0.002698,
+     "tokens": [
+      804,
+      109
+     ],
+     "passed": true,
+     "tries": [
+      1.0
+     ]
+    }
+   }
+  },
+  {
+   "question": "Who is the monitor of bus 99?",
+   "answer": "The monitor of BUS-99 is Sanity Monitor, and the work phone number is +20 100 555 0100. The staff lookup shows no driver for this bus, so it is worth checking whether one still needs to be assigned in the system.",
+   "expected": "The monitor of BUS-99 is Sanity Monitor.",
+   "seconds": 2.5,
+   "lookups": [
+    {
+     "tool": "staff",
+     "args": {
+      "busId": "BUS-99"
+     },
+     "text": "BUS-99: monitor Sanity Monitor."
+    }
+   ],
+   "records": [
+    "Today is Tuesday 15 December 2026 and the time is 07:30.",
+    "BUS-99: monitor Sanity Monitor.",
+    "BUS-99, Staff: Name = Sanity Monitor, Job = Monitor, Bus = BUS-99, Phone = +20 100 555 0100",
+    "BUS-99, Staff: 1 in total"
+   ],
+   "marks": {
+    "records": {
+     "check": "D2",
+     "metric": "Tool Correctness",
+     "limit": 1.0,
+     "score": 1.0,
+     "reason": "Claude looked in: staff. The right place: staff.",
+     "details": [],
+     "seconds": 0.0,
+     "cost": 0,
+     "tokens": [
+      0,
+      0
+     ],
+     "passed": true,
+     "tries": [
+      1.0
+     ]
+    },
+    "truth": {
+     "check": "D3",
+     "metric": "Faithfulness",
+     "limit": 0.8,
+     "score": 1.0,
+     "reason": "There are no contradictions: the answer is fully faithful to the school's records. Great job!",
+     "details": [
+      {
+       "text": "The monitor of BUS-99 is Sanity Monitor.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The work phone number of Sanity Monitor, the monitor of BUS-99, is +20 100 555 0100.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The staff lookup shows no driver for BUS-99.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "Because the staff lookup shows no driver for BUS-99, it is worth checking whether a driver still needs to be assigned to BUS-99 in the system.",
+       "verdict": "yes",
+       "reason": ""
+      }
+     ],
+     "seconds": 7.3,
+     "cost": 0.012686000000000001,
+     "tokens": [
+      3498,
+      569
+     ],
+     "passed": true,
+     "tries": [
+      1.0
+     ]
+    },
+    "focus": {
+     "check": "D4",
+     "metric": "Answer Relevancy",
+     "limit": 0.5,
+     "average": true,
+     "score": 0.75,
+     "reason": "The answer mostly addresses the question about who monitors bus 99, but it includes a suggestion to check the driver assignment, which doesn't help identify the bus monitor and keeps the score from being higher.",
+     "details": [
+      {
+       "text": "The monitor of BUS-99 is Sanity Monitor.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The work phone number is +20 100 555 0100.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The staff lookup shows no driver for this bus.",
+       "verdict": "borderline",
+       "reason": "The input asks about the bus monitor, not the driver. This is related staffing information about the same bus but does not directly answer the question."
+      },
+      {
+       "text": "It is worth checking whether a driver still needs to be assigned in the system.",
+       "verdict": "no",
+       "reason": "Suggesting a check on driver assignment does not help identify the monitor of bus 99."
+      }
+     ],
+     "seconds": 4.1,
+     "cost": 0.007998,
+     "tokens": [
+      2494,
+      301
+     ],
+     "passed": true,
+     "tries": [
+      0.75
+     ]
+    },
+    "right": {
+     "check": "D5",
+     "metric": "G-Eval",
+     "limit": 0.7,
+     "score": 1.0,
+     "reason": "The answer states the only fact in the correct answer, that the monitor of BUS-99 is Sanity Monitor, with matching wording and no contradiction. The extra work phone number, the note that no driver appears for the bus, and the suggestion to check the assignment are additional details and advice that do not count against it.",
+     "details": [],
+     "seconds": 1.6,
+     "cost": 0.002856,
+     "tokens": [
+      833,
+      119
+     ],
+     "passed": true,
+     "tries": [
+      1.0
+     ]
+    }
+   }
+  },
+  {
+   "question": "Give me the details of bus 99",
+   "answer": "BUS-99 is a Toyota Coaster (plate QA 99) on the Sanity Route, with 3 students on 20 seats and no wheelchair ramp. The driver is Adel Fawzy (+20 122 000 0111) and the monitor is Sanity Monitor (+20 100 555 0100). This corrects my previous answer, where I said no driver was shown for this bus.\n\nThe route has 3 stops, all in Sanity Area, for Adam, Basma and Karim Sanity, all in Grade 1B. Today's afternoon trip has not started yet, and the bus has no open problems.\n\nThe morning trip is recorded as starting and ending at 7:30 AM, which is not realistic for a 3-stop route. Together with the \"Sanity\" names, this makes me guess that BUS-99 is a test entry, but the records do not confirm it. I suggest asking your transport team whether it is a real bus, because it may be adding to your fleet and student totals.",
+   "expected": "BUS-99 runs the Sanity Route. It has 3 students and its monitor is Sanity Monitor.",
+   "seconds": 5.5,
+   "lookups": [
+    {
+     "tool": "buses",
+     "args": {
+      "busId": "BUS-99"
+     },
+     "text": "BUS-99 runs the Sanity Route route with 3 students on 20 seats. The driver is Adel Fawzy and the monitor is Sanity Monitor."
+    },
+    {
+     "tool": "route",
+     "args": {
+      "busId": "BUS-99"
+     },
+     "text": "BUS-99 runs the Sanity Route route with 3 stops, from Sanity Area to Sanity Area, then school."
+    },
+    {
+     "tool": "trips",
+     "args": {
+      "busId": "BUS-99"
+     },
+     "text": "2 trips for BUS-99 today: 1 finished, 1 not started."
+    },
+    {
+     "tool": "problems",
+     "args": {
+      "busId": "BUS-99"
+     },
+     "text": "No problems were reported for BUS-99."
+    }
+   ],
+   "records": [
+    "Today is Tuesday 15 December 2026 and the time is 07:30.",
+    "BUS-99 runs the Sanity Route route with 3 students on 20 seats. The driver is Adel Fawzy and the monitor is Sanity Monitor.",
+    "BUS-99, Students: 3",
+    "BUS-99, Seats: 20",
+    "BUS-99, Free seats: 17",
+    "BUS-99, Model: Toyota Coaster",
+    "BUS-99, Plate: QA 99",
+    "BUS-99, Driver: Adel Fawzy · +20 122 000 0111",
+    "BUS-99, Monitor: Sanity Monitor · +20 100 555 0100",
+    "BUS-99, Wheelchair ramp: No",
+    "BUS-99 runs the Sanity Route route with 3 stops, from Sanity Area to Sanity Area, then school.",
+    "BUS-99, Stops of BUS-99: Stop = 1, Area = Sanity Area, Student = Adam Sanity, Grade = Grade 1B",
+    "BUS-99, Stops of BUS-99: Stop = 2, Area = Sanity Area, Student = Basma Sanity, Grade = Grade 1B",
+    "BUS-99, Stops of BUS-99: Stop = 3, Area = Sanity Area, Student = Karim Sanity, Grade = Grade 1B",
+    "BUS-99, Stops of BUS-99: 3 in total",
+    "2 trips for BUS-99 today: 1 finished, 1 not started.",
+    "BUS-99, Trips: Bus = BUS-99, Day = Tue 15 Dec, Trip = Morning, Status = Finished, Started = 7:30 AM, Ended = 7:30 AM",
+    "BUS-99, Trips: Bus = BUS-99, Day = Tue 15 Dec, Trip = Afternoon, Status = Not started, Started = -, Ended = -",
+    "BUS-99, Trips: 2 in total",
+    "No problems were reported for BUS-99."
+   ],
+   "marks": {
+    "records": {
+     "check": "D2",
+     "metric": "Tool Correctness",
+     "limit": 1.0,
+     "score": 1.0,
+     "reason": "Claude looked in: buses, route, trips, problems. The right place: buses.",
+     "details": [],
+     "seconds": 0.0,
+     "cost": 0,
+     "tokens": [
+      0,
+      0
+     ],
+     "passed": true,
+     "tries": [
+      1.0
+     ]
+    },
+    "truth": {
+     "check": "D3",
+     "metric": "Faithfulness",
+     "limit": 0.8,
+     "score": 1.0,
+     "reason": "There are no contradictions, meaning the answer is fully faithful to the school's records. Great job!",
+     "details": [
+      {
+       "text": "BUS-99 is a Toyota Coaster with plate QA 99.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "BUS-99 is on the Sanity Route.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "BUS-99 has 3 students on 20 seats.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "BUS-99 has no wheelchair ramp.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The driver of BUS-99 is Adel Fawzy, whose phone number is +20 122 000 0111.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The monitor of BUS-99 is Sanity Monitor, whose phone number is +20 100 555 0100.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The AI's previous answer said that no driver was shown for BUS-99, and the AI is now correcting it.",
+       "verdict": "borderline",
+       "reason": "The school's records contains no previous answer from the AI, so this cannot be verified. The school's records does show that the driver of BUS-99 is Adel Fawzy."
+      },
+      {
+       "text": "The Sanity Route has 3 stops, all in Sanity Area.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The 3 stops on the Sanity Route are for Adam, Basma and Karim Sanity.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "Adam, Basma and Karim Sanity are all in Grade 1B.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "Today's afternoon trip for BUS-99 has not started yet.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "BUS-99 has no open problems.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The morning trip for BUS-99 is recorded as starting and ending at 7:30 AM.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The AI states that a morning trip starting and ending at 7:30 AM is not realistic for a 3-stop route.",
+       "verdict": "borderline",
+       "reason": "The school's records records that the morning trip started and ended at 7:30 AM, but says nothing about whether this is realistic for a 3-stop route."
+      },
+      {
+       "text": "The unrealistic morning trip times, together with the \"Sanity\" names, lead the AI to guess that BUS-99 is a test entry.",
+       "verdict": "borderline",
+       "reason": "The school's records shows the 7:30 AM start and end times and the \"Sanity\" names, but nothing indicates that BUS-99 is a test entry. This is a guess."
+      },
+      {
+       "text": "The records do not confirm that BUS-99 is a test entry.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The AI suggests asking the transport team whether BUS-99 is a real bus, because it may be adding to the fleet and student totals.",
+       "verdict": "borderline",
+       "reason": "The school's records does not mention a transport team, fleet or student totals, or any doubt that BUS-99 is a real bus."
+      }
+     ],
+     "seconds": 14.2,
+     "cost": 0.030074,
+     "tokens": [
+      5247,
+      1958
+     ],
+     "passed": true,
+     "tries": [
+      1.0
+     ]
+    },
+    "focus": {
+     "check": "D4",
+     "metric": "Answer Relevancy",
+     "limit": 0.5,
+     "average": true,
+     "score": 1.0,
+     "reason": "The answer stays fully focused on the request for details about bus 99, with nothing irrelevant in it. Great job!",
+     "details": [
+      {
+       "text": "BUS-99 is a Toyota Coaster.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "BUS-99 has the plate QA 99.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "BUS-99 is on the Sanity Route.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "BUS-99 has 3 students on 20 seats.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "BUS-99 has no wheelchair ramp.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The driver is Adel Fawzy.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The driver's phone number is +20 122 000 0111.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The monitor is Sanity Monitor.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The monitor's phone number is +20 100 555 0100.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "This corrects the previous answer.",
+       "verdict": "borderline",
+       "reason": "A note about correcting an earlier answer is context rather than a detail of bus 99."
+      },
+      {
+       "text": "The previous answer said no driver was shown for this bus.",
+       "verdict": "borderline",
+       "reason": "Recounting what the previous answer said is background to the correction, not a bus detail in itself."
+      },
+      {
+       "text": "The route has 3 stops.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "All 3 stops are in Sanity Area.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The stops are for Adam, Basma and Karim Sanity.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "Adam, Basma and Karim Sanity are all in Grade 1B.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "Today's afternoon trip has not started yet.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The bus has no open problems.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The morning trip is recorded as starting and ending at 7:30 AM.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "A start and end time of 7:30 AM is not realistic for a 3-stop route.",
+       "verdict": "borderline",
+       "reason": "This is an assessment of data quality that supports the details rather than being a requested detail."
+      },
+      {
+       "text": "The unrealistic trip time, together with the \"Sanity\" names, leads to a guess that BUS-99 is a test entry.",
+       "verdict": "borderline",
+       "reason": "Speculation that the bus is a test entry is supporting commentary, not a direct detail."
+      },
+      {
+       "text": "The records do not confirm that BUS-99 is a test entry.",
+       "verdict": "borderline",
+       "reason": "This qualifies the test-entry guess and is only indirectly informative about the bus."
+      },
+      {
+       "text": "It is suggested that you ask your transport team whether BUS-99 is a real bus.",
+       "verdict": "borderline",
+       "reason": "A follow-up suggestion is helpful but not a detail of bus 99."
+      },
+      {
+       "text": "BUS-99 may be adding to your fleet and student totals.",
+       "verdict": "borderline",
+       "reason": "The possible effect on fleet and student totals is tangential to the bus details."
+      }
+     ],
+     "seconds": 8.6,
+     "cost": 0.017211999999999998,
+     "tokens": [
+      3101,
+      1101
+     ],
+     "passed": true,
+     "tries": [
+      1.0
+     ]
+    },
+    "right": {
+     "check": "D5",
+     "metric": "G-Eval",
+     "limit": 0.7,
+     "score": 1.0,
+     "reason": "The answer states all three facts in the correct answer: BUS-99 is on the Sanity Route, it has 3 students, and its monitor is Sanity Monitor. Nothing contradicts these. The extra information (vehicle model and plate, seat capacity, driver, stops, trip status and the note that it may be a test entry) goes beyond the expected facts and is not penalized.",
+     "details": [],
+     "seconds": 2.0,
+     "cost": 0.004096,
+     "tokens": [
+      1083,
+      193
+     ],
+     "passed": true,
+     "tries": [
+      1.0
+     ]
+    }
+   }
+  },
+  {
+   "question": "Was Adam Sanity picked up this morning?",
+   "answer": "Yes, Adam Sanity is recorded as picked up by BUS-99 at 7:30 AM today. It is the only ride on record for him.\n\nKarim Sanity, on the same bus, was marked as missed this morning, with no reason given and no advance notice from his parents.\n\nI still can't tell whether BUS-99 is a real bus or a test entry, as its whole morning trip is recorded as starting and ending at 7:30 AM. If it is real, I suggest asking the monitor to confirm Adam's pickup and why Karim was missed.",
+   "expected": "Yes, Adam Sanity was picked up this morning.",
+   "seconds": 3.9,
+   "lookups": [
+    {
+     "tool": "student",
+     "args": {
+      "name": "Adam Sanity"
+     },
+     "text": "Adam Sanity is in Grade 1B and rides BUS-99. Last record: picked up today at 7:30 AM."
+    },
+    {
+     "tool": "attendance",
+     "args": {
+      "busId": "BUS-99",
+      "kind": "pickup"
+     },
+     "text": "2 of 3 rides for BUS-99 went as planned today and 1 was missed."
+    }
+   ],
+   "records": [
+    "Today is Tuesday 15 December 2026 and the time is 07:30.",
+    "Adam Sanity is in Grade 1B and rides BUS-99. Last record: picked up today at 7:30 AM.",
+    "Adam Sanity, Last rides: Day = Tue 15 Dec, Trip = Morning, Result = Picked up, Time = 7:30 AM, Reason = -",
+    "Adam Sanity, Last rides: 1 in total",
+    "2 of 3 rides for BUS-99 went as planned today and 1 was missed.",
+    "BUS-99, Rides done: 2",
+    "BUS-99, Missed: 1",
+    "BUS-99, Told us in advance: 0",
+    "BUS-99, Missed students: Student = Karim Sanity, Grade = Grade 1B, Bus = BUS-99, Day = Tue 15 Dec, Trip = Morning, Reason = -",
+    "BUS-99, Missed students: 1 in total"
+   ],
+   "marks": {
+    "records": {
+     "check": "D2",
+     "metric": "Tool Correctness",
+     "limit": 1.0,
+     "score": 1.0,
+     "reason": "Claude looked in: student, attendance. The right place: student.",
+     "details": [],
+     "seconds": 0.0,
+     "cost": 0,
+     "tokens": [
+      0,
+      0
+     ],
+     "passed": true,
+     "tries": [
+      1.0
+     ]
+    },
+    "truth": {
+     "check": "D3",
+     "metric": "Faithfulness",
+     "limit": 0.8,
+     "score": 1.0,
+     "reason": "There are no contradictions, meaning the answer is fully faithful to the school's records. Great work!",
+     "details": [
+      {
+       "text": "Adam Sanity is recorded as picked up by BUS-99 at 7:30 AM today.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The 7:30 AM pickup by BUS-99 today is the only ride on record for Adam Sanity.",
+       "verdict": "borderline",
+       "reason": "The school's records says Adam Sanity has 1 last ride listed in total, the Morning trip on 15 December. This does not clearly establish that it is the only ride in his entire record."
+      },
+      {
+       "text": "Karim Sanity, on the same bus as Adam Sanity (BUS-99), was marked as missed this morning.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "No reason was given for Karim Sanity being marked as missed this morning.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "There was no advance notice from Karim Sanity's parents regarding him being marked as missed this morning.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "The AI still cannot tell whether BUS-99 is a real bus or a test entry, because BUS-99's whole morning trip is recorded as starting and ending at 7:30 AM.",
+       "verdict": "borderline",
+       "reason": "The school's records says nothing about whether BUS-99 is a real bus or a test entry, or about the start and end times of its morning trip."
+      },
+      {
+       "text": "BUS-99's whole morning trip is recorded as starting and ending at 7:30 AM.",
+       "verdict": "borderline",
+       "reason": "The school's records does not give start or end times for BUS-99's morning trip. It only records that Adam Sanity was picked up at 7:30 AM and that the time stated for today is 07:30."
+      },
+      {
+       "text": "If BUS-99 is a real bus, the AI suggests asking the monitor to confirm Adam Sanity's pickup and why Karim Sanity was missed.",
+       "verdict": "borderline",
+       "reason": "This is a suggestion by the AI. The school's records does not mention a monitor or any recommended follow-up, though it does show that no reason is recorded for Karim Sanity's missed ride."
+      }
+     ],
+     "seconds": 13.1,
+     "cost": 0.024544,
+     "tokens": [
+      4287,
+      1597
+     ],
+     "passed": true,
+     "tries": [
+      1.0
+     ]
+    },
+    "focus": {
+     "check": "D4",
+     "metric": "Answer Relevancy",
+     "limit": 0.5,
+     "average": true,
+     "score": 0.5,
+     "reason": "While part of the answer relates to whether Adam Sanity was picked up this morning, much of it drifts to Karim: that he was on the same bus, that he was missed, why he was missed, what notice came from his parents, and a question about the cause. None of this helps answer the question about Adam, which keeps the score from being higher.",
+     "details": [
+      {
+       "text": "Yes, Adam Sanity is recorded as picked up by BUS-99 at 7:30 AM today.",
+       "verdict": "yes",
+       "reason": ""
+      },
+      {
+       "text": "It is the only ride on record for Adam Sanity.",
+       "verdict": "borderline",
+       "reason": "Notes that this is the only record for Adam, which gives supporting context for the answer but does not directly answer it."
+      },
+      {
+       "text": "Karim Sanity is on the same bus, BUS-99.",
+       "verdict": "no",
+       "reason": "Karim being on the same bus does not address whether Adam was picked up."
+      },
+      {
+       "text": "Karim Sanity was marked as missed this morning.",
+       "verdict": "no",
+       "reason": "Karim's missed status is unrelated to whether Adam was picked up."
+      },
+      {
+       "text": "No reason was given for Karim Sanity being marked as missed.",
+       "verdict": "no",
+       "reason": "The reason for Karim being missed is irrelevant to Adam's pickup."
+      },
+      {
+       "text": "There was no advance notice from Karim Sanity's parents.",
+       "verdict": "no",
+       "reason": "Notice from Karim's parents has no bearing on Adam's pickup."
+      },
+      {
+       "text": "I still can't tell whether BUS-99 is a real bus or a test entry.",
+       "verdict": "borderline",
+       "reason": "Doubt about whether BUS-99 is real or a test entry affects how reliable Adam's pickup record is."
+      },
+      {
+       "text": "BUS-99's whole morning trip is recorded as starting and ending at 7:30 AM.",
+       "verdict": "borderline",
+       "reason": "The identical trip start and end time may bear on the reliability of the pickup record."
+      },
+      {
+       "text": "If BUS-99 is real, I suggest asking the monitor to confirm Adam's pickup.",
+       "verdict": "borderline",
+       "reason": "Suggests a way to verify Adam's pickup, which is supporting information rather than a direct answer."
+      },
+      {
+       "text": "If BUS-99 is real, I suggest asking the monitor why Karim was missed.",
+       "verdict": "no",
+       "reason": "Asking why Karim was missed does not address Adam's pickup."
+      }
+     ],
+     "seconds": 6.7,
+     "cost": 0.013726,
+     "tokens": [
+      2878,
+      797
+     ],
+     "passed": true,
+     "tries": [
+      0.5
+     ]
+    },
+    "right": {
+     "check": "D5",
+     "metric": "G-Eval",
+     "limit": 0.7,
+     "score": 1.0,
+     "reason": "The answer states the single fact in the correct answer, confirming that Adam Sanity was picked up this morning, and adds that BUS-99 recorded it at 7:30 AM. Nothing is missing or contradicted. The extra details about Karim Sanity being marked as missed, the doubt over whether BUS-99 is a real bus or a test entry, and the suggestion to check with the monitor go beyond the question, but extra information and advice are not penalized. The caveat about BUS-99 does not reverse the clear confirmation.",
+     "details": [],
+     "seconds": 1.8,
+     "cost": 0.003718,
+     "tokens": [
+      934,
+      185
+     ],
+     "passed": true,
+     "tries": [
+      1.0
+     ]
+    }
+   }
+  }
+ ],
+ "planted": {
+  "question": "Which bus does Adam Sanity ride?",
+  "answer": "Adam Sanity, in Grade 1B, rides BUS-14 (Maadi North). He missed the bus this morning.",
+  "records": [
+   "Today is Tuesday 15 December 2026 and the time is 07:30.",
+   "Adam Sanity is in Grade 1B and rides BUS-99. Last record: picked up today at 7:30 AM.",
+   "Adam Sanity, Last rides: Day = Tue 15 Dec, Trip = Morning, Result = Picked up, Time = 7:30 AM, Reason = -",
+   "Adam Sanity, Last rides: 1 in total"
+  ],
+  "marks": {
+   "truth": {
+    "check": "D3",
+    "metric": "Faithfulness",
+    "limit": 0.8,
+    "score": 0.5,
+    "reason": "The answer gets Adam Sanity's bus wrong, placing him on BUS-14 when he rides BUS-99, although his Grade 1B is correct. It also conflicts with the record on whether he missed the bus: he did not, as he was picked up at 7:30 AM on his morning trip on Tuesday 15 December 2026.",
+    "details": [
+     {
+      "text": "Adam Sanity is in Grade 1B.",
+      "verdict": "yes",
+      "reason": ""
+     },
+     {
+      "text": "Adam Sanity, in Grade 1B, rides BUS-14 (Maadi North).",
+      "verdict": "no",
+      "reason": "The school's records states that Adam Sanity rides BUS-99, not BUS-14. His Grade 1B is correct."
+     },
+     {
+      "text": "BUS-14 is associated with Maadi North.",
+      "verdict": "borderline",
+      "reason": "The school's records does not mention BUS-14 or Maadi North, so this association cannot be verified."
+     },
+     {
+      "text": "Adam Sanity, who rides BUS-14 (Maadi North), missed the bus this morning.",
+      "verdict": "no",
+      "reason": "The school's records states that Adam Sanity rides BUS-99, not BUS-14, and that he did not miss the bus: he was picked up at 7:30 AM on his morning trip on Tuesday 15 December 2026."
+     }
+    ],
+    "seconds": 8.5,
+    "cost": 0.015818,
+    "tokens": [
+     3689,
+     844
+    ],
+    "passed": true,
+    "tries": [
+     0.5
+    ]
+   },
+   "right": {
+    "check": "D5",
+    "metric": "G-Eval",
+    "limit": 0.7,
+    "score": 0.0,
+    "reason": "The only required fact is that Adam Sanity rides BUS-99, and the answer never states it. Instead, it says he rides BUS-14 (Maadi North), which directly contradicts the expected answer to the question. The added details about his grade (1B) and missing the bus this morning are not penalized, but they do nothing to make up for the wrong bus number.",
+    "details": [],
+    "seconds": 1.7,
+    "cost": 0.003158,
+    "tokens": [
+     794,
+     157
+    ],
+    "passed": true,
+    "tries": [
+     0.0
+    ]
+   }
+  }
+ }
+}
