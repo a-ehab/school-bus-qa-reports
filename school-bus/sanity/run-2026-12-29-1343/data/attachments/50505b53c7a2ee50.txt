@@ -1,0 +1,2 @@
+D7 failed: G-Eval with a wrong expected answer: 0.00 (threshold 0.70) (The only required fact is that Adam Sanity rides BUS-14, and the answer does not state it. Instead it says he rides BUS-99, the "Sanity Route", which directly contradicts the expected answer. The extra details about Grade 1B and the 7:30 AM pickup carry no penalty, but they do nothing to correct the wrong bus number.)
+Judge claude-sonnet-5-6, 2 s, 0.0032 USD, 802 tokens read and 160 written

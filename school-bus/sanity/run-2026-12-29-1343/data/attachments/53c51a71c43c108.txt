@@ -1,0 +1,5 @@
+S1 failed: p95 below 1 ms while the users jump from 5 to 60 (p95 was 14 ms, the threshold is 1 ms)
+before: 30 requests, 0 failed, median 4 ms, p95 13 ms, max 13 ms
+spike: 897 requests, 0 failed, median 10 ms, p95 14 ms, max 26 ms
+after: 45 requests, 0 failed, median 9 ms, p95 12 ms, max 13 ms
+time="2026-12-29T13:55:11+02:00" level=error msg="thresholds on metrics 'http_req_duration{phase:spike}' have been crossed"

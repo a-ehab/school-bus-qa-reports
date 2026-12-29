@@ -1,0 +1,30 @@
+{
+ "judge": "claude-sonnet-5-6",
+ "seconds": 2,
+ "cost_usd": 0.0032,
+ "tokens": [
+  802,
+  160
+ ],
+ "question": "Which bus does Adam Sanity ride?",
+ "answer": "Adam Sanity rides BUS-99, the Sanity Route. He is in Grade 1B and was picked up this morning at 7:30 AM.",
+ "expected": "Adam Sanity rides BUS-14.",
+ "mark": {
+  "check": "D5",
+  "metric": "G-Eval",
+  "limit": 0.7,
+  "score": 0.0,
+  "reason": "The only required fact is that Adam Sanity rides BUS-14, and the answer does not state it. Instead it says he rides BUS-99, the \"Sanity Route\", which directly contradicts the expected answer. The extra details about Grade 1B and the 7:30 AM pickup carry no penalty, but they do nothing to correct the wrong bus number.",
+  "details": [],
+  "seconds": 2.0,
+  "cost": 0.0032040000000000003,
+  "tokens": [
+   802,
+   160
+  ],
+  "passed": false,
+  "tries": [
+   0.0
+  ]
+ }
+}
