@@ -1,0 +1,16 @@
+D1 passed: The judge scored 4 of 4 answers on every metric
+D2 passed: Tool Correctness, question 1: 1.00 (threshold 1.00)
+D2 passed: Tool Correctness, question 2: 1.00 (threshold 1.00)
+D2 passed: Tool Correctness, question 3: 1.00 (threshold 1.00)
+D2 passed: Tool Correctness, question 4: 1.00 (threshold 1.00)
+D3 passed: Faithfulness, question 1: 1.00 (threshold 0.80)
+D3 passed: Faithfulness, question 2: 1.00 (threshold 0.80)
+D3 passed: Faithfulness, question 3: 1.00 (threshold 0.80)
+D3 passed: Faithfulness, question 4: 1.00 (threshold 0.80)
+D4 passed: Answer Relevancy, average of 4 answers: 0.82 (threshold 0.50)
+D5 passed: G-Eval, question 1: 1.00 (threshold 0.70)
+D5 passed: G-Eval, question 2: 1.00 (threshold 0.70)
+D5 passed: G-Eval, question 3: 1.00 (threshold 0.70)
+D5 passed: G-Eval, question 4: 1.00 (threshold 0.70)
+D6 passed: Negative control, a wrong answer planted on purpose: Faithfulness 0.50, G-Eval 0.00
+Judge claude-sonnet-5-6, 17 s, 0.1678 USD, 36066 tokens read and 9563 written

@@ -1,0 +1,45 @@
+
+Running 1 test using 1 worker
+
+  x  1 web\part.js:22:3 › Admin web: the finished trip is right (12.4s)
+
+
+  1) web\part.js:22:3 › Admin web: the finished trip is right › A14 SOFT | Still to go = 1 ─────────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('trip-stat-left')
+    Expected pattern: /(^|\D)1(\D|$)/
+    Received string:  "0Still to go"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "soft toContainText" getByTestId('trip-stat-left') with timeout 10000ms
+      - waiting for getByTestId('trip-stat-left')
+        23 × locator resolved to <div class="stat " data-testid="trip-stat-left">…</div>
+           - unexpected value "0Still to go"
+
+
+       at admin-2-verify.spec.js:14
+
+      12 |   await check('A13', 'Missed = 1', (expect) => expect(id('trip-stat-missed')).toContainText(/(^|\D)1(\D|$)/));
+      13 |   const left = FAIL_ON_PURPOSE ? 1 : 0; // nobody is left, so 1 is wrong
+    > 14 |   await check('A14', `Still to go = ${left}`, (expect) => expect(id('trip-stat-left')).toContainText(new RegExp(`(^|\\D)${left}(\\D|$)`)));
+         |                                                                                        ^
+      15 |   await check('A15', 'Adam and Basma show Picked up, Karim shows Missed', async (expect) => {
+      16 |     await expect(id(`trip-student-${c.adam}-mark`)).toHaveText('Picked up');
+      17 |     await expect(id(`trip-student-${c.basma}-mark`)).toHaveText('Picked up');
+        at body (D:\claudecooking\w\school-bus-monitor\school-bus-monitor\sanity\web\admin-2-verify.spec.js:14:88)
+        at D:\claudecooking\w\school-bus-monitor\school-bus-monitor\sanity\web\part.js:36:72
+        at check (D:\claudecooking\w\school-bus-monitor\school-bus-monitor\sanity\web\part.js:36:9)
+        at D:\claudecooking\w\school-bus-monitor\school-bus-monitor\sanity\web\admin-2-verify.spec.js:14:3
+        at D:\claudecooking\w\school-bus-monitor\school-bus-monitor\sanity\web\part.js:53:7
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\.qa-agent-out\sanity\playwright\admin-2-verify-Admin-web-the-finished-trip-is-right\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\.qa-agent-out\sanity\playwright\admin-2-verify-Admin-web-the-finished-trip-is-right\error-context.md
+
+  1 failed
+    web\part.js:22:3 › Admin web: the finished trip is right ───────────────────────────────────────
