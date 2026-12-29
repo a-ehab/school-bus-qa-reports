@@ -1,0 +1,52 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"**Acceptance criterion:** AC4: trip started, admin Trip details shows the 4 checks with time
+
+**Expected:** Trip details list the 4 checks with the time 7:30
+
+**Actual:** Safety check entry showed all 4 items and 7:30
+
+**Account:** school.admin
+
+**Bus:** BUS-14","2600","MA-10-TC05 trip details show the 4 safety checks with the time","","2026-12-29","passed","2026-12-29","","UI","",""
+"**Acceptance criterion:** AC1: 3 of 4 ticked, Start button disabled
+
+**Expected:** Start stays disabled with 3 of 4 ticked; trip not started
+
+**Actual:** Start stayed disabled, sheet stayed open, trip not started
+
+**Account:** mona.salah (monitor)
+
+**Bus:** BUS-14
+
+**Ticked:** 3 of 4","57000","04-safety-check-blocks-start","","2026-12-29","passed","2026-12-29","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC2: all 4 ticked, tap start, trip live with 'Live since 7:30 · GPS on'
+
+**Expected:** Trip live with the right header; server holds the 4 checks with a time
+
+**Actual:** Trip went live, header correct, server saved 4 checks with a time
+
+**Account:** mona.salah (monitor)
+
+**Bus:** BUS-14
+
+**Clock:** 7:30","56000","05-safety-check-starts-trip","","2026-12-29","passed","2026-12-29","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** FR-4.1 / FR-4.3: the check has 4 items and the warning
+
+**Expected:** 4 items, warning text and call button are shown
+
+**Actual:** All 4 items, warning and call button shown
+
+**Account:** mona.salah (monitor)
+
+**Bus:** BUS-14","41000","06-safety-check-call-admin","","2026-12-29","passed","2026-12-29","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC3: tap 'Call the school admin', dialer opens with admin phone
+
+**Expected:** Dialer opens with the admin number
+
+**Actual:** Dialer opened showing +20 2 00000000
+
+**Account:** mona.salah (monitor)
+
+**Admin phone:** +20 2 0000 0000","41000","06-safety-check-call-admin","","2026-12-29","passed","2026-12-29","","Mobile UI (Maestro)","",""
+"","50846","05-safety-check-starts-trip","","2026-12-29","failed","2026-12-29","","Test Suite","05-safety-check-starts-trip",""
+"","50938","04-safety-check-blocks-start","","2026-12-29","failed","2026-12-29","","Test Suite","04-safety-check-blocks-start",""
