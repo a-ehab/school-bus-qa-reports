@@ -1,0 +1,50 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"**Acceptance criterion:** AC4: trip started -> Admin Trip details shows the 4 checks with time (FR-4.4)
+
+**Expected:** Trip details list the 4 checks and the time
+
+**Actual:** All 4 checks and 7:30 were shown
+
+**Notes:** The trip is started through the API (setup); the phone side is covered by TC03.
+
+**Account:** school.admin
+
+**Trip:** BUS-14 pickup","2800","MA-10-TC05 trip details show the 4 safety checks with the time","","2026-12-29","passed","2026-12-29","","UI","",""
+"**Acceptance criterion:** AC1: 3 of 4 ticked -> Start button disabled (FR-4.1, FR-4.2)
+
+**Expected:** Start is disabled with fewer than 4 ticks and the trip does not start
+
+**Actual:** Start was disabled with 0 and 3 ticks, enabled at 4, and the trip did not start
+
+**Account:** mona.salah (BUS-14)
+
+**Trip:** Morning pickup
+
+**Clock:** 7:30 AM","55000","04-safety-check-blocks-start","","2026-12-29","passed","2026-12-29","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** FR-4.1 / FR-4.3: 4 check items and 'Something is wrong? Do not start.' with 'Call the school admin'
+
+**Expected:** Sheet shows 4 items, the warning and the call button
+
+**Actual:** All shown (covered in the TC01 and TC04 runs)
+
+**Notes:** Asserted inside flows 04 and 06 (same video as TC01 and TC04).
+
+**Account:** mona.salah (BUS-14)","40000","06-safety-check-call-admin","","2026-12-29","passed","2026-12-29","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC3: tap 'Call the school admin' -> dialer opens with admin phone (FR-4.3)
+
+**Expected:** Dialer opens with the admin phone
+
+**Actual:** Dialer opened showing +20 2 00000000 (the dialer drops one space)
+
+**Notes:** Dialer formatting differs by a space only.
+
+**Admin phone:** +20 2 0000 0000","40000","06-safety-check-call-admin","","2026-12-29","passed","2026-12-29","","Mobile UI (Maestro)","",""
+"**Acceptance criterion:** AC2: all 4 ticked, tap start -> trip live, header 'Live since 7:30 - GPS on'; FR-4.4 check saved with the trip
+
+**Expected:** Trip live with the header text; server holds the 4 checks with a time
+
+**Actual:** Trip went live with the expected header; server saved 1 safety check with 4 items and a time
+
+**Account:** mona.salah (BUS-14)
+
+**Header:** Live since 7:30 · GPS on","51000","05-safety-check-starts-trip","","2026-12-29","passed","2026-12-29","","Mobile UI (Maestro)","",""
